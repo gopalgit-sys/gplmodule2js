@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+form{
+    border-radius: 30px;
+    padding: 20px 10px;
+    box-shadow: 10px 10px 5px rgb(62, 91, 236);
+    background-color: burlywood;
+}
+h2{
+    margin-left: 3em;
+    color: #0046FF;
+    font-style: italic;
+}
+  
+.form-label{
+   display: block;
+   justify-content: first baseline;
+   font-size: 20px;
+   color: #FF2DD1;
+   
+}  
+input{
+    margin-left: 7em;
+    padding: 5px;
+    max-width: 400px;
+}
+.form-text{
+    margin-left: 6em;
+}
+.invalid-feedback{
+    margin-left: 3em;
+    padding: 10px;
+}
+.form-check-label{
+    font-size: 20px;
+    color: #9929EA
+}
+button{
+    cursor: pointer;
+    padding: 5px;
+    margin-top: 5px;
+    width: 100%;
+    color: green;
+    font-size: 20px;
+}

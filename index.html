@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up form</title>
+    <link type="text/css" rel="stylesheet" href="style.css">  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+
+</head>
+<body>
+  
+  <form class="signup-form">
+    <h2>Signup Form</h2><br>
+  <div class="mb-3">
+    <label for="Inputname" class="form-label">Full name:</label>
+    <input type="text" class="form-control" id="Inputname" aria-describedby="name" required>
+    <div id="name" class="form-text">Enter your full name.</div>
+  </div><br>
+  <div class="mb-3">
+    <label for="InputEmail1" class="form-label">Email:</label>
+    <input type="email" class="form-control" id="Inputemail" required>
+    <div id="email" class="form-text">Enter your email.</div>
+  </div><br>
+
+  <div class="mb-3">
+    <label for="InputPassword1" class="form-label">Password:</label>
+    <input type="password" class="form-control" id="InputPassword1" aria-describedby="emailHelp" required>
+    <div id="InputPassword1" class="form-text">Must be 8-20 characters long.</div>
+  </div><br>
+
+  <div class="mb-3">
+    <label for="InputPassword2" class="form-label">Conform Password:</label>
+    <input type="password" class="form-control" id="InputPassword2" required>
+    <div id="InputPassword2" class="form-text">Must be 8-20 characters long.</div>
+  </div><br>
+
+
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1" required>
+    <label class="form-check-label" for="exampleCheck1">Check me out</label><br>
+    <div class="invalid-feedback">You must agree before submitting.</div>
+  </div>
+  <button type="submit" class="btn btn-outline-success">Submit</button>
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
